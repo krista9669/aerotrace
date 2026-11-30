@@ -1,4 +1,4 @@
-# AeroTrace — Aviation Component Lifecycle & Traceability
+# AeroTrace: Aviation Component Lifecycle & Traceability (Working On)
 
 AeroTrace is a full-stack application for tracking aircraft, engines, and the components installed on them, along with the lifecycle events (inspections, repairs, overhauls, and so on) recorded against each component. It gives you a single place to register assets, install and remove components, log who did what and when, and then read the whole history back as one aircraft-level traceability tree.
 
